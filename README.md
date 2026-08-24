@@ -32,7 +32,7 @@ For windows (automatically adds firewall rule, enabling port connections from ot
 * Entity Framework Core + SQLite
 * SignalR via Blazor Server
 * Bootstrap 5
-* xUnit (unit tests)
+* xUnit, Moq (unit tests)
 
 ## Architecture
 * Clean Architecture with Vertical Slice
